@@ -1,0 +1,80 @@
+/* Section full chiều ngang, nền xanh–trắng nhẹ */
+.history {
+  width: 100%; /* full bề ngang màn hình */
+  background: linear-gradient(
+    135deg,
+    #ffffff 0%,
+    /* xanh da trời */ #f4f7fa 40%,
+    /* xanh dương biển */ #f2f8fa 100% /* pha trắng */
+  );
+  position: relative;
+  overflow: hidden;
+  padding: 40px 20px;
+  margin-top: 60px;
+}
+
+/* khối nội dung ở giữa, dễ đọc */
+.history__inner {
+  max-width: 1300px;
+  margin: 0 auto;
+  backdrop-filter: blur(2px);
+  padding: clamp(20px, 4vw, 36px);
+
+  /* trạng thái trước khi xuất hiện */
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.history__inner.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* badge + tiêu đề */
+.history__badge {
+  display: inline-block;
+  font-size: 12px;
+  letter-spacing: 0.18em;
+  color: #0f5132;
+  background: #e7f7ef;
+  border: 1px solid #ccebdd;
+  padding: 6px 10px;
+  border-radius: 999px;
+}
+.history-logan {
+  margin-left: 900px;
+  font-size: 20px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  color: #b6b6b9;
+}
+.history__title {
+  margin: 12px 0 10px;
+  font-size: clamp(70px, 3vw, 28px);
+  color: #102a43;
+  font-weight: 800;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+/* đoạn văn */
+.history__text {
+  font-size: 19px;
+  line-height: 1.85;
+  color: #0c1420;
+  margin: 10px 50px;
+  text-align: justify;
+}
+
+.history__text strong {
+  font-size: 30px;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+}
+
+/* tôn trọng người dùng giảm chuyển động */
+@media (prefers-reduced-motion: reduce) {
+  .history__inner {
+    transition: none;
+    opacity: 1;
+    transform: none;
+  }
+}

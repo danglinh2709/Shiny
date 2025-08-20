@@ -1,0 +1,38 @@
+.tryon-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.webcam {
+  width: 640px;
+  height: 480px;
+  border-radius: 12px;
+  z-index: 1;
+}
+
+.glasses-overlay {
+  position: absolute;
+  width: 200px; /* chỉnh theo tỷ lệ mặt */
+  z-index: 2;
+  pointer-events: none;
+}
+
+.close-btn {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  background: red;
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 5px;
+}

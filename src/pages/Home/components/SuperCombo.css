@@ -1,0 +1,13 @@
+.supercombo {
+  max-width: 750px;
+  color: rgb(140, 139, 139);
+  display: flex;
+  flex-direction: column;
+  float: right;
+  margin: 50px;
+  font-weight: bold;
+  font-style: italic;
+}
+.supercombo h1 {
+  font-size: 30px;
+}
