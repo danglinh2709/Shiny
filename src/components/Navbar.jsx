@@ -1,7 +1,7 @@
-import "./Navbar.css";
 import { Link, NavLink, useNavigate } from "react-router-dom";
 import { useEffect, useRef, useState } from "react";
 import CartDrawer from "./CartDrawer";
+import "./Navbar.css";
 
 function Navbar() {
   const [cartOpen, setCartOpen] = useState(false);

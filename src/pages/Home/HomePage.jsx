@@ -1,8 +1,8 @@
-import HeroFeatured from "../Home/components/HeroFeatured";
-import Benefits from "../Home/components/Benefit";
-import HistoryIntro from "../Home/components/HistoryIntro";
-import FeaturedProducts from "../Home/components/FeaturedProducts";
-import Blog from "../Home/components/Blog";
+import HeroFeatured from "./components/HeroFeatured";
+import Benefits from "./components/Benefit";
+import HistoryIntro from "./components/HistoryIntro";
+import FeaturedProducts from "./components/FeaturedProducts";
+import Blog from "./components/Blog";
 import SuperCombo from "./components/SuperCombo";
 import SectionBonus from "./components/SectionBonus";
 
